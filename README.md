@@ -1,2 +1,2 @@
 # Excel-Sales-Dashboard
-This project is all about the annual E-commerce sales 
+This project focuses on analyzing e-commerce sales data using Microsoft Excel. It involves cleaning and organizing raw data, creating pivot tables, and using charts to identify sales trends, top-performing products, customer behavior, and regional performance. Key Excel features like formulas, conditional formatting, and dashboards are used to generate insights that help in better decision-making and improving business performance.
